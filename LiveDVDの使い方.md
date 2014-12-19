@@ -1,3 +1,9 @@
+### 前提条件
+
+* この LiveDVD はメモリが最低でも 6GB 必要です。(GUI なしの Light 版は近日中に作ります)
+
+### 使い方
+
 * [Wakame-VDC LiveDVD](https://s3-ap-northeast-1.amazonaws.com/iso-no-wakwame/1boxwakame.iso)でマシンを起動します。
     * md5: c628fd6dcab9f485bb465c68db7638f1
     * sha1: f5ffdeecf5d1930274b028600f5e6622230bfd18
