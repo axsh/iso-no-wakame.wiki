@@ -2,6 +2,8 @@
 
 * OS は CentOS 6.5 x86_64 を想定しています。
 * epel のリポジトリも設定されていることを想定しています。
+* SELinux の設定は SELINUX=permissive でなく SELINUX=disabled に設定していること。(permissive だとエラーになるため)
+
 
 # リポジトリ情報の追加とツールのインストール
 
