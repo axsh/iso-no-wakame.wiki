@@ -13,8 +13,17 @@
 * DHCP サーバから IP アドレスが取得できる環境であれば、デスクトップに「Wakame-VDC WebUI」というショートカットが作成されているので、それをクリックすると WebUI が表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.07.png)
 * DHCP サーバが存在しないもしくは IP アドレスが取得できない環境であれば、デスクトップに「WakeWakameVDC」というショートカットが作成されているので、それをクリックすると簡素なセットアップダイアログが表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.01.png)
 * ダイアログは「IPアドレスの入力」「サブネットマスクの入力」「GWの入力」を入力するだけです。無事ネットワークが設定されたら、デスクトップに「Wakame-VDC WebUI」というショートカットが作成されるので、それをクリックすると WebUI が表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.07.png)
+* LiveDVD ではデモ用に既にセキュリティグループとキーペアが設定してありますが、自分で登録および設定することも可能です。なお、既に設定してあるキーペアを利用してインスタンスを起動した場合は、インスタンスに ssh でログインするときに以下のように ssh コマンドを LiveDVD 上で実行してください。
+
+```
+sudo ssh -i /opt/axsh/wakame-vdc/demo.data/pri.pem ubuntu@インスタンスのIPアドレス
+```
+
+![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.09.png)
 
 ### Wakame-VDC LiveDVD without X 版の使い方
+
+Wakame-VDC LiveDVD without X 版は現在 LiveDVD 14.12 となってます。最新版を使いたい場合は Wakame-VDC LiveDVD with X 版を利用してください。
 
 * [Wakame-VDC LiveDVD without X 版](https://s3-ap-northeast-1.amazonaws.com/iso-no-wakwame/Wakame-VDC.LiveDVD.iso)でマシンを起動します。
     * md5:  bf6c25cf384410de9b12ed2840ea6eb6
