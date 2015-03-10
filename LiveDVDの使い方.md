@@ -3,6 +3,17 @@
 * Wakame-VDC LiveDVD without X 版はメモリが最低でも 4GB 必要です。
 * Wakame-VDC LiveDVD with X 版はメモリが最低でも 4GB 必要です。
 
+### Wakame-VDC LiveDVD with X 版の使い方
+
+* [Wakame-VDC LiveDVD with X 版](https://s3-ap-northeast-1.amazonaws.com/iso-no-wakwame/Wakame-VDC.LiveDVD.15.03.RC2.iso)でマシンを起動します。
+    * md5: 5b6961b71280e11ecd8a6cbdc12e6ea3
+    * sha1: 08c7f0273d4898b1554a6df51e70c0f6925ed65d
+    * sha256: e80d5dc2c311f6ea0f273662b124be754130bc43c1f825f7b13b0a141c0aae95
+* 一般ユーザ wakame でデスクトップ環境に自動ログインします。
+* DHCP サーバから IP アドレスが取得できる環境であれば、デスクトップに「Wakame-VDC WebUI」というショートカットが作成されているので、それをクリックすると WebUI が表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.07.png)
+* DHCP サーバが存在しないもしくは IP アドレスが取得できない環境であれば、デスクトップに「WakeWakameVDC」というショートカットが作成されているので、それをクリックすると簡素なセットアップダイアログが表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.01.png)
+** ダイアログは「IPアドレスの入力」「サブネットマスクの入力」「GWの入力」を入力するだけです。無事ネットワークが設定されたら、デスクトップに「Wakame-VDC WebUI」というショートカットが作成されるので、それをクリックすると WebUI が表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.07.png)
+
 ### Wakame-VDC LiveDVD without X 版の使い方
 
 * [Wakame-VDC LiveDVD without X 版](https://s3-ap-northeast-1.amazonaws.com/iso-no-wakwame/Wakame-VDC.LiveDVD.iso)でマシンを起動します。
@@ -38,13 +49,3 @@ sudo start vdc-hva
 sudo start vdc-webui
 ```
 
-### Wakame-VDC LiveDVD with X 版の使い方
-
-* [Wakame-VDC LiveDVD with X 版](https://s3-ap-northeast-1.amazonaws.com/iso-no-wakwame/Wakame-VDC.LiveDVD.15.03.RC2.iso)でマシンを起動します。
-    * md5: 5b6961b71280e11ecd8a6cbdc12e6ea3
-    * sha1: 08c7f0273d4898b1554a6df51e70c0f6925ed65d
-    * sha256: e80d5dc2c311f6ea0f273662b124be754130bc43c1f825f7b13b0a141c0aae95
-* 一般ユーザ wakame でデスクトップ環境に自動ログインします。
-* DHCP サーバから IP アドレスが取得できる環境であれば、デスクトップに「Wakame-VDC WebUI」というショートカットが作成されているので、それをクリックすると WebUI が表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.07.png)
-* DHCP サーバが存在しないもしくは IP アドレスが取得できない環境であれば、デスクトップに「WakeWakameVDC」というショートカットが作成されているので、それをクリックすると簡素なセットアップダイアログが表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.01.png)
-** ダイアログは「IPアドレスの入力」「サブネットマスクの入力」「GWの入力」を入力するだけです。無事ネットワークが設定されたら、デスクトップに「Wakame-VDC WebUI」というショートカットが作成されるので、それをクリックすると WebUI が表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.07.png)
