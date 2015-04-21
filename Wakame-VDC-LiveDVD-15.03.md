@@ -9,6 +9,10 @@
     * md5: 82b084dbed1f619fb8d82258ad30dab3
     * sha1: ebadfd34472356f355f1df9ff895d85bd11789ab
     * sha256: aee54a1ec1d96ce838b05d01befd15f807ee4d0f25b9f03253dd1152b8a612f9
+
+#### 自動1台構成
+ブートメニューでそのまま10秒待っていると「自動1台構成」で起動します。
+
 * 一般ユーザ wakame でデスクトップ環境に自動ログインします。
 * DHCP サーバから IP アドレスが取得できる環境であれば、デスクトップに「Wakame-VDC WebUI」というショートカットが作成されているので、それをクリックすると WebUI が表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.07.png)
 * DHCP サーバが存在しないもしくは IP アドレスが取得できない環境であれば、デスクトップに「WakeWakameVDC」というショートカットが作成されているので、それをクリックすると簡素なセットアップダイアログが表示されます。![WakeWakameVDC_shortcut](https://raw.githubusercontent.com/axsh/iso-no-wakame/master/README/iso-no-wakame-15.03.RC2.01.png)
