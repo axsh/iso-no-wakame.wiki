@@ -15,19 +15,31 @@ dd if=Wakame-vdc.LiveDVD.15.07.iso of=/dev/sdX
 
 仮想マシンで動かす場合は iso ファイルを仮想マシンの起動メディアとして設定してください。
 
-## ネットワーク構成
+## 起動モード
+
+LiveDVD を起動した際には下記のような自動起動(10秒)画面になります。
+
+![起動画面](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.01.png)
+
+この画面のまま10秒待つとデフォルトの起動モード(Boot)で起動します。一方、この画面のときに何かキーを押すと下記のような起動モードを選択する画面になります。
+
+![起動モード](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.02.png)
+
+以下にこの起動モードを説明します。
+
+* Boot
+** 1台構成のときに選択
+* Auto_boxes
+** 複数台構成のときに選択
+
+
+## ネットワーク構成例
 
 ### 1台構成時
+
+1台構成で利用する場合は、
 
 ### 複数台構成時
 
 
-# 起動モード
 
-* Boot
-* Boot (Basic Video)
-* Verify and Boot
-* Boot from local drive
-* Auto_boxes
-* Manual_1box
-* Manual_boxes
