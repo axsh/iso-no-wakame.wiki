@@ -160,6 +160,34 @@ Wakame-vdc の設定と起動が完了すると進捗ダイアログが消え、
 
 ![WakeWakamevdc5](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.14.png)
 
+### 起動モード「Auto_boxes」の場合
+
+起動モードで「Auto_boxes」を選んだ場合は以下の操作になります。
+
+#### 既存の DHCP サーバがある場合
+
+デスクトップに [WakeWakamevdc] というショートカットを確認することができます。
+
+![WakeWakamevdcのショートカット](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.07.png)
+
+WakeWakamevdc のショートカットをクリックすると、ネットワーク設定の進捗ダイアログが(ちょっとだけ)出ます。
+
+![WakeWakamevdc1](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.15.png)
+
+そのあと以下の「構成タイプを選択するダイアログ」が表示されます。「Type 1」は1台構成の場合に選択します。「Type 2」は dcmgr 1台と hva 複数台の場合に選択します。ただし、1台構成の場合はここで選択するよりも前述の起動モード「Boot」のほうが簡単です。(よって、この先は Type2 を選択したものとして説明を進めます)
+
+![WakeWakamevdc2](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.16.png)
+
+上記のダイアログで [Type 2] を選択し [OK] をクリックするとまた進捗ダイアログが表示されます。
+
+![WakeWakamevdc3](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.17.png)
+
+hva を起動するための PXE ブートなどの設定が完了すると以下のダイアログが表示されます。
+
+![WakeWakamevdc3](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.18.png)
+
+
+
 ```
 sudo sed -i -e '755s/dhcp_//' /usr/local/bin/wake-wakame-vdc
 ```
