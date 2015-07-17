@@ -105,6 +105,61 @@ LiveDVD を起動した際には下記のような自動起動(10秒)画面に�
 
 # 利用手順
 
+## LiveDVD の起動から Wakame-vdc の設定および起動までの流れ
+
+前述の起動モードのいずれかを選択すると下記の起動画面が表示されます。(たぶん)ビデオカードのスペックによってどちらかの画面が表示されます。
+
+![グラフィカルなboot splash](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.03.png)
+
+![テキストベースなboot splash](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.04.png)
+
+OS の起動処理が完了すると X Window System に自動ログインする画面で10秒待ちます。
+
+![GUI の自動ログイン](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.05.png)
+
+### 起動モード「Boot」の場合
+
+起動モードで「Boot」を選んだ場合や選ばずに10秒のタイムアウトを待った場合は以下の操作になります。
+
+#### 既存の DHCP サーバがある場合
+
+接続しているネットワーク環境に DHCP サーバがある場合は、X Windows System に自動ログインするとデスクトップに [Wakame-vdc WebUI] というショートカットを確認することができます。
+
+![WebUIへのショートカット](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.06.png)
+
+このショートカットがある場合は既に Wakame-vdc の設定および起動が完了しています。次節の「Wakame-vdc を使ってみる」に進んでください。
+
+#### DHCP サーバがない場合
+
+DHCP サーバから IP が取得できない場合や DHCP サーバがない環境で起動した場合は、デスクトップに [WakeWakamevdc] というショートカットを確認することができます。
+
+![WakeWakamevdcのショートカット](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.07.png)
+
+WakeWakamevdc のショートカットをクリックすると、以下のように IP アドレスを入力するダイアログが表示されます。
+
+![WakeWakamevdc1](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.08.png)
+
+IP アドレスを入力し [OK] をクリックすると次はサブネットマスクを入力するダイアログが表示されます。
+
+![WakeWakamevdc2](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.09.png)
+
+サブネットマスクを入力し [OK] をクリックすると次はゲートウェイを入力するダイアログが表示されます。
+
+![WakeWakamevdc3](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.10.png)
+
+ゲートウェイを入力し [OK] をクリックすると以下のように確認するダイアログが表示されます。
+
+![WakeWakamevdc3](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.11.png)
+
+[OK] をクリックすると(...クリックするしかないですが)、以下のように進捗が表示されます。
+
+![WakeWakamevdc4](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.12.png)
+![WakeWakamevdc5](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.13.png)
+
+Wakame-vdc の設定と起動が完了すると進捗ダイアログが消え、デスクトップの [WakeWakamevdc] ショートカットが [Wakame-vdc WebUI] ショートカットに変化します。
+
+![WakeWakamevdc5](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.14.png)
+
 ```
 sudo sed -i -e '755s/dhcp_//' /usr/local/bin/wake-wakame-vdc
 ```
