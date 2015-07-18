@@ -160,6 +160,8 @@ Wakame-vdc の設定と起動が完了すると進捗ダイアログが消え、
 
 ![WakeWakamevdc5](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.14.png)
 
+これで Wakame-vdc の準備が完了したので、次節の「Wakame-vdc を使ってみる」に進んでください。
+
 ### 起動モード「Auto_boxes」の場合
 
 起動モードで「Auto_boxes」を選んだ場合は以下の操作になります。
@@ -186,9 +188,47 @@ hva を起動するための PXE ブートなどの設定が完了すると以�
 
 ![WakeWakamevdc3](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.18.png)
 
+次に hva 用のマシンの電源を入れます (hva 用マシンの BIOS で PXE ブートするように事前に設定しておいてください)。すると以下のように PXE ブートの画面でしばらく止まります。
 
+![PXE Boot](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.19.png)
+
+しばらくすると以下のように Wakame-vdc LiveDVD の起動画面が表示されます。
+
+![hva boot](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.20.png)
+
+OS の起動が完了すると以下のように CLI の画面が表示されます。(LiveDVD での hva 用ホストは GUI 不要なため CLI オンリーにしてます)
+
+![hva1](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.21.png)
+
+前述の dcmgr 側のダイアログで [OK] をクリックすると以下のように「現在 dcmgr が認識している hva のノード」が一覧で表示されますので、これで問題なければ [OK] をクリックします。
+
+![WakeWakamevdc4](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.22.png)
+
+変な英語で最後の確認が表示されるので [OK] をクリックします。
+
+![WakeWakamevdc4](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.23.png)
+
+進捗ダイアログが表示されます。
+
+![WakeWakamevdc4](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.24.png)
+
+Wakame-vdc の設定と起動が完了すると進捗ダイアログが消え、デスクトップの [WakeWakamevdc] ショートカットが [Wakame-vdc WebUI] ショートカットに変化します。
+
+![WakeWakamevdc5](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.14.png)
+
+これで Wakame-vdc の準備が完了したので、次節の「Wakame-vdc を使ってみる」に進んでください。
+
+#### DHCP サーバがない場合
+
+この環境下で起動モード「Auto_boxes」を選択した場合、まず以下のコマンドを実行してください。
 
 ```
 sudo sed -i -e '755s/dhcp_//' /usr/local/bin/wake-wakame-vdc
 ```
+
+次に、デスクトップに [WakeWakamevdc] というショートカットを確認することができます。
+
+![WakeWakamevdcのショートカット](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.07.png)
+
+
 
