@@ -220,7 +220,7 @@ Wakame-vdc の設定と起動が完了すると進捗ダイアログが消え、
 
 #### DHCP サーバがない場合
 
-この環境下で起動モード「Auto_boxes」を選択した場合、まず以下のコマンドを実行してください。
+この環境下で起動モード「Auto_boxes」を選択した場合、ターミナルアプリで以下のコマンドを実行してください。
 
 ```
 sudo sed -i -e '755s/dhcp_//' /usr/local/bin/wake-wakame-vdc
@@ -230,5 +230,48 @@ sudo sed -i -e '755s/dhcp_//' /usr/local/bin/wake-wakame-vdc
 
 ![WakeWakamevdcのショートカット](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.07.png)
 
+あとは前述の「既存の DHCP サーバがある場合」と同じ流れになりますので、WakeWakamevdc ショートカットを実行して適宜設定してください。
+
+
+## Wakame-vdc を使ってみる
+
+デスクトップにあるショートカット [Wakame-vdc WebUI] をクリックすると以下のようにブラウザが起動し WebUI が表示されます。
+
+![Wakame-vdc WebUI](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.25.png)
+
+User に「demo」、Password に「demo」を入力しログインすると以下のように表示されます。
+
+![Wakame-vdc WebUI](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.26.png)
+
+左のペインで [Machine Images] を選択すると右のペインに登録されているマシンイメージが表示されます。
+
+![Wakame-vdc WebUI](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.27.png)
+
+イメージを選択し、[Launch Instance] をクリックすると以下のようなダイアログが表示されます。
+
+![Wakame-vdc WebUI](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.28.png)
+
+各項目を適宜設定します。例えば、ここでは以下のように設定しています。
+
+* Instance Name: vm1
+* Host Name: vm1
+* Instance Spec: kvm.large
+* SSH Key Pair: 'demo' (ssh-demo)
+* Security Groups: Available Groups にある demo (sg-demofgr) を Launch in に移動
+* Vif eth0: [nw-demo1] demo network
+
+設定したらダイアログの下部にある [Launch] をクリックします。クリックするとイメージの一覧に表示が戻るので、左のペインで [Instances] を選択すると以下のようにインスタンス一覧が表示されます。
+
+![Wakame-vdc WebUI](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.29.png)
+
+しばらく待ち(マシンスペックによって異なりますが、数十秒ほどでインスタンスが起動します)、右ペインにある [Refresh] をクリックするとインスタンスが running になるので、ターミナルアプリで以下のようにコマンドを実行し、インスタンスに接続します。(IP アドレスはインスタンスの IP に適宜読み替えてください)
+
+```
+sudo ssh -i /opt/axsh/wakame-vdc/demo.data/pri.pem ubuntu@192.0.2.20
+```
+
+接続できると以下のようにインスタンスのコマンドプロンプトが確認できるでしょう。
+
+![Wakame-vdc WebUI](images/HowtoUseLiveDVD/Wakame-vdc.LiveDVD.15.07.30.png)
 
 
