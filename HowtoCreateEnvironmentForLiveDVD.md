@@ -1,26 +1,15 @@
 # 前提条件
 
-* OS は CentOS 6.5 x86_64 を想定しています。
+* OS は CentOS 6.7 x86_64 を想定しています。
 * epel のリポジトリも設定されていることを想定しています。
 * SELinux の設定は SELINUX=permissive でなく SELINUX=disabled に設定していること。(permissive だとエラーになるため)
 
 
-# リポジトリ情報の追加とツールのインストール
-
-以下の内容を /etc/yum.repos.d/centos-livecd.repo に保存する
-
-    # Name: CentOS LiveCD repository
-    [livecd]
-    name = CentOS $releasever - LiveCD
-    baseurl = http://www.nanotechnologies.qc.ca/propos/linux/centos-live/$basearch/live
-    enabled=1
-    protect=0
-    gpgkey = http://www.nanotechnologies.qc.ca/propos/linux/RPM-GPG-KEY-PGuay2010
+# ツールのインストール
 
 以下を実行して LiveDVD 作成に必要なツール類をインストールする
 
-    yum install livecd-tools syslinux
-
+    yum install livecd-tools spin-kickstarts
 
 # 作成できるかを確認
 
@@ -62,4 +51,3 @@
 以下を実行して iso ファイルが生成されれば完成
 
     LANG=C livecd-creator --config=wakame-livedvd.ks --fslabel=1boxwakame
-
